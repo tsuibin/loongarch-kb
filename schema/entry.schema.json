@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "LoongArch KB entry front matter",
+  "type": "object",
+  "required": ["id", "type", "title", "platform", "world", "verified_at", "status", "source"],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^(faq|guide|case|reference)/[a-z0-9-]+(/[a-z0-9-]+)*$",
+      "description": "必须等于文件路径去掉 .md 后缀"
+    },
+    "type": {
+      "type": "string",
+      "enum": ["faq", "guide", "case", "reference"]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 4,
+      "maxLength": 80,
+      "description": "中文标题，一眼能看懂问题是什么"
+    },
+    "platform": {
+      "type": "string",
+      "enum": ["loongarch64", "loongarch32"]
+    },
+    "chip": {
+      "type": "string",
+      "description": "如 3A6000、2K0300，多个用逗号分隔；通用条目可写 all"
+    },
+    "os": {
+      "type": "string",
+      "description": "如 Debian 12 loong64、Loongnix 20、openEuler 24.03"
+    },
+    "kernel": {
+      "type": "string",
+      "description": "如 6.6，只写主次版本"
+    },
+    "world": {
+      "type": "string",
+      "enum": ["new", "old", "both"],
+      "description": "new=新世界（上游内核+新ABI），old=旧世界，both=两者均适用"
+    },
+    "verified_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "最后一次验证该结论正确的日期"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["verified", "unverified", "deprecated"],
+      "description": "只有 verified 进入检索池"
+    },
+    "source": {
+      "type": "string",
+      "description": "官方文档 / 社区实源 / 用户报告"
+    },
+    "section": {
+      "type": "string",
+      "description": "可选，检索时用的分组名，如 编译构建"
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "related": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "相关条目的 id"
+    }
+  },
+  "additionalProperties": false
+}
