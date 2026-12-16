@@ -21,6 +21,19 @@ tags: [LSX, LASX, 手册索引, 向量指令]
 **覆盖**：LSX（Loongson SIMD Extension，128 位）与 LASX（Loongson Advanced SIMD Extension，256 位）两个向量扩展。
 **原文**：<https://file.loongfans.cn/loonginfo/LoongArchReferenceManual-VolumeII%28VectorInstructionExtensions%29V1.11.pdf>
 
+## 指令规模
+
+| 口径 | 数量 | 说明 |
+|---|---|---|
+| 指令族 | 77 | 手册 1.2.x 的小节数，一族一个 `Instruction Format` 块 |
+| 基础助记符 | 177 | 去掉 `.B/.H/.W/.D/.Q` 等元素类型后缀、去掉 `x` 前缀后剩下的名字 |
+| 具体指令 | **1367** | 展开全部元素宽度加 LSX／LASX 两个版本，一条一行机器码 |
+
+- **LSX 686 条，LASX 681 条。** LASX 多出 6 个纯 256 位助记符（如 `XVPERM.W`、`XVREPLVE0`），其余都是 LSX 指令的 256 位版本。
+- 1367 这个数按附录 B 指令编码表逐条去重统计，引用精确条数时应使用这个口径。
+- 正文逐条写出的名字合计约 1210 条，比附录 B 少约 157 条——原因是正文不少族把多条指令合并在同一个 `Instruction Format` 块里（如 `[X]VSRLN.{B.H/H.W/W.D}, [X]VSRAN.{B.H/H.W/W.D}` 一行覆盖四组），不是缺漏。
+- 各章体量差得远：整数算术约 440 条、位操作约 330 条，两章占六成；字符串处理整章只有 `VFRSTP`/`VFRSTPI` 一族 8 条。
+
 ## 结构地图
 
 | 部分 | 内容 | 页 |
@@ -42,7 +55,7 @@ tags: [LSX, LASX, 手册索引, 向量指令]
 1. **先确定指令在哪一类**：从上面的结构地图按功能定位到 1.2.x，再翻对应页。
 2. **读伪代码前先读附录 A**：手册正文的语义描述用一套自定义伪代码，变量命名与循环约定在附录 A 定义，跳过它容易误读元素顺序和位序。
 3. **反查 opcode 用附录 B**：只知道机器码或反汇编出 `0x7xxxxxxx` 一类数值时，附录 B 按编码位段列出指令。
-4. **寄存器别名关系先看编程模型**：`vN`／`xN`／`fN` 三个寄存器堆互相重叠，且有"写入后哪一段变成未定义"的规则，写内联汇编或编译器后端时必读，见 `reference/vector/01-programming-model`。
+4. **寄存器别名关系先看编程模型**：`vN`／`xN`／`fN` 三个寄存器堆互相重叠，且有“写入后哪一段变成未定义”的规则，写内联汇编或编译器后端时必读，见 `reference/vector/01-programming-model`。
 
 ## 本知识库内的配套条目
 
