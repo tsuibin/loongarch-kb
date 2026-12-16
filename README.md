@@ -70,6 +70,9 @@ _template/   新建条目从这里复制
 | `reference/vector/00-handbook-index` | 手册版本、结构地图（编程模型 + 八类指令 + 附录 A/B）、查询路径 |
 | `reference/vector/01-programming-model` | v/x/f 寄存器重叠与未定义规则、元素类型记号、FCSR、小端、原子性 |
 | `reference/vector/02` 到 `09` | 八个指令大类的族清单与原文页码，共 77 个指令族 |
+| `reference/vector/intrinsics-*` | GCC 12.3 的 `__lsx_` / `__lasx_x` C 内建函数速查（总览 + 整数/位运算/浮点/访存四类），417 个函数名逐条编译验证 |
+
+**instructions 与 intrinsics 的分工**：`02`～`09` 是指令助记符与页码（回原文查语义），`intrinsics-*` 是写 C 代码时用的函数名（按操作查函数）。两者通过指令族名对应，例如 `__lsx_vadd_b` ↔ 手册 `VADD.B`（1.2.1.1）。
 
 **这里不放语法表。** PDF 双栏排版会让自动抽取把指令名和操作数串错行，而知识库里一条错误的语法比没有更糟。分类条目只给“族名 + 页码”——族名足以判断有没有你要的指令（含 `[X]`、`{B/H/W/D/Q}`、`[U]` 等记号的含义），其余回原文查证。
 
