@@ -42,6 +42,16 @@
 - [向量重排与混合指令](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/vector/08-shuffle-mix.md): 1.2.7，15 个指令族，p133-147。
 - [向量内存访问指令](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/vector/09-memory-access.md): 1.2.8，2 个指令族，p148-149。
 
+## 向量 intrinsics（C 内建函数速查）
+
+基于 GCC 12.3 的 lsxintrin.h / lasxintrin.h，函数名逐条编译验证；`__lsx_` 为 128 位、`__lasx_x` 为 256 位。
+
+- [intrinsics 总览](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/vector/intrinsics-overview.md): 头文件、编译开关(-mlsx/-mlasx/-D__loongarch_frecipe)、__m128i/__m256i 类型、命名规则与四个速查表的索引。
+- [整数算术 intrinsics](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/vector/intrinsics-integer-arithmetic.md): 加减乘除/饱和/极值/宽化运算的 __lsx_/__lasx_ 函数名，33 个操作族。
+- [位运算与移位 intrinsics](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/vector/intrinsics-bitwise-shift.md): 逻辑运算/移位/饱和移位/位域/计数的 C 内建函数，27 个操作族。
+- [浮点 intrinsics](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/vector/intrinsics-float.md): 浮点四则/开方/倒数/舍入取整/比较/转换，含 __loongarch_frecipe 特性开关说明。
+- [访存与重排 intrinsics](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/vector/intrinsics-memory-shuffle.md): 向量访存/重排/打包/扩展/广播的 C 内建函数。
+
 ## Optional
 
 - [元数据字段定义](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/schema/entry.schema.json): front matter 的机器可读 schema，供 Agent 校验条目合法性。
