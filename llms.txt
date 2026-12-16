@@ -16,10 +16,16 @@
 
 - [undefined reference to __atomic_load_8](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/build/undefined-reference-atomic.md): loongarch64 下缺 libatomic 链接参数，含修复与验证记录。
 - [configure 不识别 loongarch64 主机](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/build/configure-unknown-host-loongarch64.md): config.guess/config.sub 版本过旧，需更新 automake 或手动传 --build。
+- [bison 报 m4 subprocess failed 或找不到 m4sugar.m4](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/build/bison-m4-subprocess.md): bison 内建路径写死 /usr/bin/m4 与 /usr/share/bison，sysroot 下用 M4 与 BISON_PKGDATADIR 覆盖，Loongnix 23.3 实测。
+- [sysroot 构建中 pkg-config 返回宿主机路径导致找不到头文件](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/build/pkg-config-sysroot-dir.md): 必须设 PKG_CONFIG_SYSROOT_DIR 才给 -I/-L 加 sysroot 前缀，GTK 编译实测。
+- [LD_PRELOAD 兼容层导致 meson 生成的头文件变成 0 字节](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/build/ld-preload-break-meson-capture.md): posix_spawn shim 忽略文件动作，破坏 meson --internal exe --capture 的 stdout 捕获，表现为 enum 未声明。
+- [wxWidgets 编译报 wxGetTimeOfDay 未声明](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/case/build/wxwidgets-gettimeofday-misdetect.md): configure 在 sysroot 下把 gettimeofday 误判为不支持，手工在 setup.h 打开 HAVE_GETTIMEOFDAY。
+- [EDK2 loongarch64 应用链接报 memset/memcpy 未定义](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/case/build/edk2-loongarch-libc-memset.md): GCC 把大零初始化改成外部 memset，EDK2 无 libc，加 shim 映射到 SetMem/CopyMem，Ventoy.efi 实测。
 
 ## 启动与固件
 
 - [上电后串口无任何输出](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/case/boot/no-serial-output.md): 启动链路排查顺序与常见成因，含波特率与固件版本核对。
+- [Ventoy 是否支持 LoongArch64，社区如何自建启动工具](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/boot/ventoy-loongarch64-support-status.md): 官方 2023-05 明确不支持（含原帖出处），社区用 GRUB 2.14 + EDK2 stable202608 自建，含已验证 EFI 产物。
 
 ## 向量扩展（LSX / LASX）
 
