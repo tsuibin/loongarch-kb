@@ -1,0 +1,53 @@
+[
+  {
+    "id": "faq/build/configure-unknown-host-loongarch64",
+    "title": "configure 不识别 loongarch64 主机",
+    "section": "编译构建",
+    "path": "faq/build/configure-unknown-host-loongarch64.md",
+    "raw_url": "https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/build/configure-unknown-host-loongarch64.md",
+    "type": "faq",
+    "platform": "loongarch64",
+    "chip": "all",
+    "os": "Debian 12 loong64",
+    "kernel": 6.6,
+    "world": "new",
+    "status": "unverified",
+    "source": "官方文档",
+    "verified_at": "2026-12-17",
+    "stale": false
+  },
+  {
+    "id": "faq/build/undefined-reference-atomic",
+    "title": "编译报错 undefined reference to __atomic_load_8",
+    "section": "编译构建",
+    "path": "faq/build/undefined-reference-atomic.md",
+    "raw_url": "https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/build/undefined-reference-atomic.md",
+    "type": "faq",
+    "platform": "loongarch64",
+    "chip": "2K1000",
+    "os": "Debian 12 loong64",
+    "kernel": 6.6,
+    "world": "new",
+    "status": "unverified",
+    "source": "官方文档",
+    "verified_at": "2026-12-17",
+    "stale": false
+  },
+  {
+    "id": "case/boot/no-serial-output",
+    "title": "上电后串口没有任何输出",
+    "section": "启动与固件",
+    "path": "case/boot/no-serial-output.md",
+    "raw_url": "https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/case/boot/no-serial-output.md",
+    "type": "case",
+    "platform": "loongarch64",
+    "chip": "2K0300",
+    "os": "Debian 12 loong64",
+    "kernel": 6.6,
+    "world": "new",
+    "status": "unverified",
+    "source": "用户报告",
+    "verified_at": "2026-12-17",
+    "stale": false
+  }
+]
