@@ -49,5 +49,39 @@
     "source": "用户报告",
     "verified_at": "2026-12-17",
     "stale": false
+  },
+  {
+    "id": "reference/vector/00-handbook-index",
+    "title": "向量扩展手册索引：LoongArch Reference Manual Vol.II-a v1.11",
+    "section": "向量扩展",
+    "path": "reference/vector/00-handbook-index.md",
+    "raw_url": "https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/vector/00-handbook-index.md",
+    "type": "reference",
+    "platform": "loongarch64",
+    "chip": "all",
+    "os": "all",
+    "kernel": "n/a",
+    "world": "both",
+    "status": "verified",
+    "source": "官方文档 LoongArch Reference Manual Vol.II-a v1.11",
+    "verified_at": "2026-12-17",
+    "stale": false
+  },
+  {
+    "id": "reference/vector/01-programming-model",
+    "title": "向量扩展编程模型：寄存器、类型与原子性",
+    "section": "向量扩展",
+    "path": "reference/vector/01-programming-model.md",
+    "raw_url": "https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/vector/01-programming-model.md",
+    "type": "reference",
+    "platform": "loongarch64",
+    "chip": "all",
+    "os": "all",
+    "kernel": "n/a",
+    "world": "both",
+    "status": "verified",
+    "source": "官方文档 LoongArch Reference Manual Vol.II-a v1.11 第 1.1 节",
+    "verified_at": "2026-12-17",
+    "stale": false
   }
 ]
