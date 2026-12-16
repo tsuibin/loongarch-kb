@@ -35,7 +35,7 @@ kernel: 6.6
 world: new
 verified_at: 2026-12-10
 status: verified
-source: 社区实源
+source: 社区实测
 ---
 
 **问题**：……
@@ -55,11 +55,23 @@ source: 社区实源
 faq/         一个具体问题的答案，100-300 字
 guide/       有序操作步骤，300-800 字
 case/        现象－原因－解法－验证 四段式，300-600 字
-reference/   参数、寄存器、接口，一行一条
+reference/   参数、寄存器、指令集手册速查，一行一条
 schema/      front matter 的 JSON Schema
 scripts/     CI 用脚本，本地也能跑
 _template/   新建条目从这里复制
 ```
+
+## 指令集手册
+
+`reference/vector/` 收录官方指令集手册的结构化索引，当前覆盖 LoongArch Reference Manual Volume II-a: Vector Instruction Extensions **V1.11**（197 页，LSX 128 位 / LASX 256 位向量扩展）。
+
+| 条目 | 内容 |
+|---|---|
+| `reference/vector/00-handbook-index` | 手册版本、结构地图（编程模型 + 八类指令 + 附录 A/B）、查询路径 |
+| `reference/vector/01-programming-model` | v/x/f 寄存器重叠与未定义规则、元素类型记号、FCSR、小端、原子性 |
+| `reference/vector/02` 到 `09` | 八个指令大类的族清单与原文页码，共 77 个指令族 |
+
+**这里不放语法表。** PDF 双栏排版会让自动抽取把指令名和操作数串错行，而知识库里一条错误的语法比没有更糟。分类条目只给“族名 + 页码”——族名足以判断有没有你要的指令（含 `[X]`、`{B/H/W/D/Q}`、`[U]` 等记号的含义），其余回原文查证。
 
 ## 给 AI 用
 
