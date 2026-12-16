@@ -5,7 +5,7 @@ title: configure 不识别 loongarch64 主机
 platform: loongarch64
 chip: all
 os: Debian 12 loong64
-kernel: 6.6
+kernel: "6.6"
 world: new
 verified_at: 2026-12-17
 status: unverified

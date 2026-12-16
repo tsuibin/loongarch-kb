@@ -74,6 +74,14 @@ def validate_file(path: Path, schema: dict) -> list[str]:
         if allowed and fm[field] not in allowed:
             errs.append(f"{rel}: {field}={fm[field]!r} 不在允许值 {allowed} 中")
 
+    # YAML 会把 6.6 解析成 float，不强制字符串的话索引里就不是 6.6 而是 6.6:number
+    for text_field in ("kernel", "chip", "os", "source", "section"):
+        value = fm.get(text_field)
+        if value is not None and not isinstance(value, str):
+            errs.append(
+                f"{rel}: {text_field}={value!r} 被 YAML 解析成了 {type(value).__name__}，请加引号写成字符串"
+            )
+
     title = fm.get("title")
     if title:
         n = len(str(title))

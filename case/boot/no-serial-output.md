@@ -5,7 +5,7 @@ title: 上电后串口没有任何输出
 platform: loongarch64
 chip: 2K0300
 os: Debian 12 loong64
-kernel: 6.6
+kernel: "6.6"
 world: new
 verified_at: 2026-12-17
 status: unverified

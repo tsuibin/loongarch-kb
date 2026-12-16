@@ -5,7 +5,7 @@ title: 编译报错 undefined reference to __atomic_load_8
 platform: loongarch64
 chip: 2K1000
 os: Debian 12 loong64
-kernel: 6.6
+kernel: "6.6"
 world: new
 verified_at: 2026-12-17
 status: unverified

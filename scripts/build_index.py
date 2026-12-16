@@ -64,7 +64,8 @@ def main() -> None:
                 "platform": fm.get("platform"),
                 "chip": fm.get("chip"),
                 "os": fm.get("os"),
-                "kernel": fm.get("kernel"),
+                # 强转字符串：YAML 会把 6.6 解析成浮点数
+                "kernel": str(fm.get("kernel") or ""),
                 "world": fm.get("world"),
                 "status": fm.get("status"),
                 "source": fm.get("source"),
