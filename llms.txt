@@ -58,6 +58,10 @@
 - [QEMU 8.2 loongarch64 下编译的用户态程序低地址 SIGSEGV](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/case/run/qemu-tcg-loongarch-userspace-sigsegv.md): 内核/systemd 正常但 generator/modprobe 低地址崩；对照实验手写 syscall ELF 稳定、编译二进制崩，指向旧 QEMU TCG 对新工具链代码的模拟缺陷。
 - [LoongArch UEFI ISO 引导两处坑](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/case/build/loongarch-iso-efi-boot-pitfalls.md): El Torito EFI 引导镜像必须是 FAT（裸 PE 会 Unable to boot），GRUB root 用 search --file 而非 (cd)。
 
+## 开发环境
+
+- [在 loongarch64 上测试 VSCode 插件](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/guide/tooling/vscode-extension-test-loongarch64.md): 用龙芯社区 code-oss 1.100.3 + userspace Xvfb 安装/激活插件，views.log 验证视图注册，纯 JS 插件用 node 直接测 parser。
+
 ## Optional
 
 - [元数据字段定义](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/schema/entry.schema.json): front matter 的机器可读 schema，供 Agent 校验条目合法性。
