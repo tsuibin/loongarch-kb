@@ -39,4 +39,6 @@ do_page_fault(): sending SIGSEGV to modprobe for invalid read 0x0 / 0x88
 
 **验证**：对照实验中手写 syscall ELF 稳定运行 85 秒无 SIGSEGV，编译二进制（静态/动态）均立即崩，证据见 `github.com/tsuibin/ULoong-live-iso` 的 `test-evidence/VM-TEST-REPORT.md`。
 
+**旁证（容器）**：把同一批 ULoong 用户态用 bwrap 放在**本机原生 loongarch64 内核**下运行（无指令模拟），dpkg/apt/systemd/bash/python/openssl/动态链接/多线程全部正常（`github.com/tsuibin/ULoong-live-iso` 的 `test-evidence/CONTAINER-TEST-REPORT.md`）。同一批二进制在原生内核正常、在 QEMU TCG 下崩，进一步确证是 QEMU TCG 模拟缺陷而非 rootfs 或二进制本身问题。
+
 **本案例不适用的情形**：若崩溃发生在内核阶段（EFI stub/解压之前），是 ISO/固件问题不是本条；若低地址访问伴随 `stack smashing detected`，同样先确认是否编译代码——本条目只覆盖"编译用户态崩、手写汇编/内核正常"这一组合。
