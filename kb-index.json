@@ -136,6 +136,23 @@
     "stale": false
   },
   {
+    "id": "case/build/uloong-live-iso-from-apt",
+    "title": "从 apt 源构建 ULoong loong64 Live ISO",
+    "section": "编译构建",
+    "path": "case/build/uloong-live-iso-from-apt.md",
+    "raw_url": "https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/case/build/uloong-live-iso-from-apt.md",
+    "type": "case",
+    "platform": "loongarch64",
+    "chip": "all",
+    "os": "ULoong Resolute 26.04",
+    "kernel": "6.6",
+    "world": "new",
+    "status": "verified",
+    "source": "社区实测",
+    "verified_at": "2026-12-17",
+    "stale": false
+  },
+  {
     "id": "case/build/wxwidgets-gettimeofday-misdetect",
     "title": "wxWidgets 编译报 wxGetTimeOfDay 未声明",
     "section": "编译构建",
