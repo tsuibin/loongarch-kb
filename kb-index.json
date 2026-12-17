@@ -102,6 +102,23 @@
     "stale": false
   },
   {
+    "id": "guide/tooling/vscode-extension-test-loongarch64",
+    "title": "在 loongarch64 上测试 VSCode 插件（code-oss + Xvfb）",
+    "section": "开发环境",
+    "path": "guide/tooling/vscode-extension-test-loongarch64.md",
+    "raw_url": "https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/guide/tooling/vscode-extension-test-loongarch64.md",
+    "type": "guide",
+    "platform": "loongarch64",
+    "chip": "all",
+    "os": "Loongnix Server 23.3",
+    "kernel": "6.6",
+    "world": "new",
+    "status": "verified",
+    "source": "社区实测",
+    "verified_at": "2026-12-17",
+    "stale": false
+  },
+  {
     "id": "case/boot/no-serial-output",
     "title": "上电后串口没有任何输出",
     "section": "启动与固件",
