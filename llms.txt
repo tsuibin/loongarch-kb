@@ -66,6 +66,10 @@
 
 - [新世界能否编译 ABI1.0（旧世界）软件](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/build/abi1-old-world-compile-support.md): 本机 gcc 12.3 只支持 lp64d；有 app-compat 旧世界运行时（glibc 2.28）能运行但不能编译 ABI1.0，需旧世界工具链或容器。
 
+## LoongArch32 硬件与缺陷
+
+- [OpenLA132 7 类上游硅级缺陷速查](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/loongarch32/openla132-silicon-bugs.md): 第三方 WIP 手册所述 7 类缺陷（CACOP/LLBIT/AXI DECERR 等）、Patch B-G 修复要点、CoreMark 数据与 4 处审校疑点（未独立复现，unverified）。
+
 ## Optional
 
 - [元数据字段定义](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/schema/entry.schema.json): front matter 的机器可读 schema，供 Agent 校验条目合法性。
