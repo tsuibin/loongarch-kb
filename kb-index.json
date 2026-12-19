@@ -238,6 +238,23 @@
     "stale": false
   },
   {
+    "id": "reference/loongarch32/openla132-silicon-bugs",
+    "title": "OpenLA132（LoongArch32 核）7 类上游硅级缺陷速查",
+    "section": "硬件与缺陷",
+    "path": "reference/loongarch32/openla132-silicon-bugs.md",
+    "raw_url": "https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/loongarch32/openla132-silicon-bugs.md",
+    "type": "reference",
+    "platform": "loongarch32",
+    "chip": "OpenLA132",
+    "os": "all",
+    "kernel": "n/a",
+    "world": "both",
+    "status": "unverified",
+    "source": "用户提供的第三方 WIP 技术手册（LongDah-E3 / Zaozi OpenLA132，2026-12-19），未经独立复现",
+    "verified_at": "2026-12-19",
+    "stale": false
+  },
+  {
     "id": "reference/vector/00-handbook-index",
     "title": "向量扩展手册索引：LoongArch Reference Manual Vol.II-a v1.11",
     "section": "向量扩展",
