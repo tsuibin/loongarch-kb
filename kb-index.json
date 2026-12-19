@@ -17,6 +17,23 @@
     "stale": false
   },
   {
+    "id": "faq/build/abi1-old-world-compile-support",
+    "title": "新世界 loongarch64 机器能否编译 ABI1.0（旧世界）软件",
+    "section": "编译构建",
+    "path": "faq/build/abi1-old-world-compile-support.md",
+    "raw_url": "https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/build/abi1-old-world-compile-support.md",
+    "type": "faq",
+    "platform": "loongarch64",
+    "chip": "all",
+    "os": "Loongnix Server 23.3",
+    "kernel": "6.6",
+    "world": "new",
+    "status": "verified",
+    "source": "社区实测",
+    "verified_at": "2026-12-19",
+    "stale": false
+  },
+  {
     "id": "faq/build/bison-m4-subprocess",
     "title": "bison 报 m4 subprocess failed 或找不到 m4sugar.m4",
     "section": "编译构建",
