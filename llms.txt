@@ -62,6 +62,10 @@
 
 - [在 loongarch64 上测试 VSCode 插件](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/guide/tooling/vscode-extension-test-loongarch64.md): 用龙芯社区 code-oss 1.100.3 + userspace Xvfb 安装/激活插件，views.log 验证视图注册，纯 JS 插件用 node 直接测 parser。
 
+## ABI 世代
+
+- [新世界能否编译 ABI1.0（旧世界）软件](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/build/abi1-old-world-compile-support.md): 本机 gcc 12.3 只支持 lp64d；有 app-compat 旧世界运行时（glibc 2.28）能运行但不能编译 ABI1.0，需旧世界工具链或容器。
+
 ## Optional
 
 - [元数据字段定义](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/schema/entry.schema.json): front matter 的机器可读 schema，供 Agent 校验条目合法性。
