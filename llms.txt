@@ -68,7 +68,7 @@
 
 ## LoongArch32 硬件与缺陷
 
-- [OpenLA132 7 类上游硅级缺陷速查](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/loongarch32/openla132-silicon-bugs.md): 第三方 WIP 手册所述 7 类缺陷（CACOP/LLBIT/AXI DECERR 等）、Patch B-G 修复要点、CoreMark 数据与 4 处审校疑点（未独立复现，unverified）。
+- [OpenLA132 10 项上游硅级缺陷与 Stage 2 性能增强速查](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/reference/loongarch32/openla132-silicon-bugs.md): 第三方 WIP 手册（提交 0094215）所述 10 项缺陷（含新增 MERRERA/AWLOCK/ARBURST）、纯原生 AXI4 重构、7 项性能开关、CoreMark 3.0701 数据与 4 处审校疑点（未独立复现，unverified）。
 
 ## Optional
 
