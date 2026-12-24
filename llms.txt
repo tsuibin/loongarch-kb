@@ -27,6 +27,7 @@
 
 - [上电后串口无任何输出](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/case/boot/no-serial-output.md): 启动链路排查顺序与常见成因，含波特率与固件版本核对。
 - [Ventoy 是否支持 LoongArch64，社区如何自建启动工具](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/boot/ventoy-loongarch64-support-status.md): 官方 2023-05 明确不支持（含原帖出处），社区用 GRUB 2.14 + EDK2 stable202608 自建，含已验证 EFI 产物。
+- [RustSBI 能否用于 LoongArch，龙架构的对应固件层是什么](https://raw.githubusercontent.com/tsuibin/loongarch-kb/main/faq/boot/rustsbi-loongarch-availability.md): RustSBI 是 RISC-V 专有 SBI（M/HS 模式 + ecall），LoongArch 无 SBI 规范，对应层为 UEFI/EDK2 + GRUB/EfiStub；Rust 裸机可用 loongarch64-unknown-none，UEFI 需自定义 target。
 
 ## 向量扩展（LSX / LASX）
 
